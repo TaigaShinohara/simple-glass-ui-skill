@@ -7,6 +7,16 @@
   - `simple-glass` → `simple-glass-ui-skill`
 - 導入済みの旧名フォルダは残るため、手動で削除するか skills-updater（旧名の自動削除に対応）で更新する。
 
+## v1.4.0 (2026-12-26)
+
+better-ui 系スキル（jakubkrehel/skills、MIT License）から、既存 references と重ならない4分野だけを取り込み（2026-12-14にローカル取り込み済みの内容を公開リポジトリへ反映）。
+
+- **references/accessibility.md を追加**：WCAG 2.2・キーボード／フォーカス・スクリーンリーダー・フォームの点検。原文（better-accessibility）を Android／Flutter／iOS にも汎化して要約・再構成
+- **references/typography.md を追加**：タイプスケール・行間・行長・切り捨て・サイズ下限（better-typography）。feel.md §6 と重なる項目は参照に留めた
+- **references/writing.md を追加**：ラベル・ボタン・エラー・空状態・確認文の書き方（better-writing）。UI内の短文に絞り、一般文章の推敲とは領分を分けた
+- **references/viewport-audit.md を追加**：全幅点検と stress test（viewport-audit＋break を統合）。同梱の実行スクリプトは取り込まず、点検の考え方とチェックリストだけを採用。原文のシードアカウント／バイパス手順は不採用（正規手段が無ければ未確認とする）
+- SKILL.md の「読む順番」に上記4件への参照（6〜9番）を追加
+
 ## v1.3.0 (2026-12-05)
 
 レビュー指摘への全面対応。

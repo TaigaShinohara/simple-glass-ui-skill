@@ -20,8 +20,12 @@ iOSのLiquid Glassに着想を得た、シンプルなガラス質感。**質感
 3. **references/parts.md** — パーツごとの面・角丸・状態。
 4. プラットフォーム別（該当のみ）：compose.md ／ ios.md ／ flutter.md ／ web.md
 5. **references/feel.md** — 手触り（同心角丸・当たり判定・動き）。納品前の点検に使う。
-6. 見本：`assets/sample.html`（ライト／ダークの画像 `assets/sample-*.png`）。仕上がりの較正に使う。
-7. 検証：`scripts/contrast.py`（コントラストのゲートを機械で測る）。
+6. **references/accessibility.md** — アクセシビリティ（WCAG 2.2・キーボード／フォーカス・読み上げ・フォーム）。操作できるUIの実装と点検に使う。
+7. **references/typography.md** — タイポグラフィ（スケール・行間・行長・切り捨て・サイズ下限）。feel.md §6 と重なる項目は feel.md が正本。
+8. **references/writing.md** — UI文言（ラベル・ボタン・エラー・空状態・確認文）。画面内の短い文を書くときに使う。
+9. **references/viewport-audit.md** — 全幅点検と stress test（幅ごとの崩れ、全状態を並べる点検）。納品前の最終確認に使う。
+10. 見本：`assets/sample.html`（ライト／ダークの画像 `assets/sample-*.png`）。仕上がりの較正に使う。
+11. 検証：`scripts/contrast.py`（コントラストのゲートを機械で測る）。
 
 ## 核：4要素
 
